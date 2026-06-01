@@ -1,0 +1,10 @@
+node_modules
+frontend
+backend
+.next
+.claude
+.github
+playwright-report
+test-results
+*.log
+.env*

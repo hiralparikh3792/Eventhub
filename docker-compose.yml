@@ -1,0 +1,8 @@
+services:
+  playwright:
+    build:
+      context: .
+      dockerfile: Dockerfile.playwright
+    volumes:
+      - ./playwright-report:/app/playwright-report
+      - ./test-results:/app/test-results
